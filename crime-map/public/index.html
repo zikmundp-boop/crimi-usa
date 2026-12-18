@@ -38,4 +38,4 @@ Promise.all([fetch(GEO).then(r=>r.json()),load()]).then(([geo])=>{
   l.bindTooltip(()=>{const cc=codeFor(f);return cc?`${data.states[cc].name}: ${data.states[cc].count}`:(f.properties[PROP]||"");});}}).addTo(map);
  map.fitBounds(layer.getBounds(),{padding:[10,10]});render();});
 load();setInterval(load,60000);
-</script></body></html>
+</script><!-- Crimi © Petr Zikmund. Original design and code. --><footer style="text-align:center;color:#9aa3b2;padding:18px;font-size:13px">© 2026 Petr Zikmund · Crimi World · Všechna práva vyhrazena</footer></body></html>
