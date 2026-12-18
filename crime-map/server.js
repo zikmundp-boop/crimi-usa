@@ -226,6 +226,7 @@ async function handler(req, res) {
     return send(res, 200, JSON.stringify(buildResponse()), {
       'Content-Type': MIME['.json'],
       'Cache-Control': 'public, max-age=30',
+      'Access-Control-Allow-Origin': '*',
     });
   }
 
