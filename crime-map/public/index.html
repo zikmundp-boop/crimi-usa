@@ -96,10 +96,20 @@
   .meta .st { font-weight: 600; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; font-size: inherit; }
   .empty { color: var(--muted); }
   .error { color: var(--fresh); }
+
+/* Crimi unified design */
+:root{--bg:#0d0f14;--panel:#161a22;--ink:#eef1f6;--mute:#9aa3b2;--line:#262c38;--sea:#0a0c10;--hl:#e63946;--s0:#1a1f29;--s1:#3a2430;--s2:#5c2432;--s3:#8c2b3a;--s4:#c23344;--s5:#e63946}
+body{background:#0d0f14!important;color:#eef1f6}
+.crimi-nav{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+.crimi-nav .brand{font-weight:800;letter-spacing:.04em;margin-right:.6rem}
+.crimi-nav .brand b{color:#e63946}
+.crimi-nav a{color:#9aa3b2;text-decoration:none;border:1px solid #262c38;border-radius:999px;padding:.25rem .8rem;font-size:.85rem}
+.crimi-nav a.on{background:#e63946;border-color:#e63946;color:#fff;font-weight:700}
+.crimi-nav a:hover{color:#fff}
 </style>
 </head>
 <body>
-<header>
+<header><nav class="crimi-nav"><span class="brand">CRIMI<b>.</b></span><a class="" href="https://krimi-cz-2.onrender.com">Crimi CZ</a><a class="on" href="https://crime-map-i742.onrender.com">Crimi USA</a><a class="" href="https://japan-krimi-izjf.onrender.com">Crimi Japan</a></nav>
   <h1>Krimi zprávy z USA podle států</h1>
   <p class="status" id="status" role="status">Načítám zprávy…</p>
 </header>
